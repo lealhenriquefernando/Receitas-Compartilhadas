@@ -29,3 +29,6 @@
 
 ## Dicas
 - Para o sachet d'épices, envolva os ingredientes em gaze culinária, musselina ou um filtro de papel próprio para especiarias e amarre com barbante. Assim, o sabor é extraído durante o cozimento sem deixar resíduos no caldo.
+
+## Fonte
+- Apostila Culinária Saudável – Cacau Cozinha (Aula 1)

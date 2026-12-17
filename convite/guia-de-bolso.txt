@@ -1,0 +1,20 @@
+📖 *Caderno de Receitas Compartilhadas*
+
+Oi! Você foi convidado(a) para o nosso caderno de receitas. 💛
+Você conversa com uma inteligência artificial e ela procura receitas e guarda as suas. Não precisa criar conta nem instalar nada.
+
+*1️⃣ Abra uma IA gratuita*
+ChatGPT (chatgpt.com), Gemini (gemini.google.com), Claude (claude.ai) ou Copilot (copilot.microsoft.com). Comece uma conversa nova.
+
+*2️⃣ Copie e cole esta frase na conversa:*
+
+Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INSTRUCOES.md
+
+*3️⃣ Converse normalmente*
+• "Tem receita de pudim?"
+• "Quero colocar uma receita" (e mande foto, PDF ou texto)
+
+Para *enviar* receitas você vai precisar do código do grupo:
+🔑 *Código do grupo:* ____________
+
+Tutorial completo: https://github.com/lealhenriquefernando/receitas-compartilhadas

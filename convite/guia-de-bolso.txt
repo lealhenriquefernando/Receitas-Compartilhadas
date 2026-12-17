@@ -3,12 +3,13 @@
 Oi! Você foi convidado(a) para o nosso caderno de receitas. 💛
 Você conversa com uma inteligência artificial e ela procura receitas e guarda as suas. Não precisa criar conta nem instalar nada.
 
-*1️⃣ Abra uma IA gratuita*
-ChatGPT (chatgpt.com), Gemini (gemini.google.com), Claude (claude.ai) ou Copilot (copilot.microsoft.com). Comece uma conversa nova.
+*1️⃣ Abra uma destas IAs gratuitas*
+ChatGPT (chatgpt.com) ou Claude (claude.ai). Comece uma conversa nova.
+(O Gemini não funciona com o caderno.)
 
 *2️⃣ Copie e cole esta frase na conversa:*
 
-Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INSTRUCOES.md
+Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INSTRUCOES.md (se não abrir, tente este: https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INSTRUCOES.md)
 
 *3️⃣ Converse normalmente*
 • "Tem receita de pudim?"

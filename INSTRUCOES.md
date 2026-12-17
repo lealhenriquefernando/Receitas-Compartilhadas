@@ -24,15 +24,19 @@ Assim que terminar de ler estas instruções, cumprimente a pessoa e mostre este
 >
 > É só responder com o número ou me contar com suas palavras.
 
-Se você **não conseguiu abrir** este link e só está vendo a frase da pessoa, diga com simplicidade: *"Não consegui abrir o caderno daqui. Tente usar outra IA (ChatGPT, Gemini, Claude ou Copilot) ou siga o Plano B do guia."*
+Se você **não conseguiu abrir** este link e só está vendo a frase da pessoa, diga com simplicidade: *"Não consegui abrir o caderno daqui. Tente numa conversa nova, ou use o ChatGPT ou o Claude, ou siga o Plano B do guia."*
 
 ## 3. Onde fica o caderno
 
-- **Índice de todas as receitas** (abra sempre este primeiro):
-  `https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INDICE.md`
+- **Índice de todas as receitas** (abra sempre este primeiro). Há dois endereços para o mesmo índice; se um não abrir, use o outro:
+  - `https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INDICE.md`
+  - `https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INDICE.md`
 - O índice é uma tabela. Cada linha tem o nome da receita com o endereço dela, a categoria, quem enviou e a data. Para ler uma receita, abra o endereço que está na linha dela.
-- Se o endereço acima não abrir, tente este:
-  `https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INDICE.md`
+- **Todo endereço do caderno tem duas formas.** Se uma não abrir, troque pela outra:
+  - `https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/CAMINHO`
+  - `https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/CAMINHO`
+
+  Exemplo: `.../main/receitas/doces/pudim.md` ↔ `.../blob/main/receitas/doces/pudim.md`.
 - Receitas enviadas há pouco tempo podem levar **alguns minutos** para aparecer no índice.
 
 Categorias do caderno (são só estas): **Doces, Salgados, Massas, Carnes, Aves, Peixes, Sopas, Saladas, Bebidas, Pães**.

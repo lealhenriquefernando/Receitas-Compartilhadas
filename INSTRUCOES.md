@@ -117,9 +117,14 @@ Monte o **link de envio** usando o modelo da seção 6, preenchido com: código 
 Depois diga à pessoa, de forma bem simples:
 > *"Pronto! Agora é só tocar no link abaixo. Vai abrir uma página com a sua receita já preenchida. Lá embaixo, toque no botão **Enviar**. Só isso! 😊"*
 
-E coloque o link logo abaixo, **como link clicável**.
+Entregue o link **de dois jeitos**, sempre:
+1. **Como link clicável**, logo abaixo da mensagem.
+2. **O mesmo endereço completo dentro de um bloco de código** (entre três crases), para a pessoa poder copiar. Antes do bloco, escreva:
+   > *"Se ao tocar no link abrir uma **pesquisa do Google** ou der erro, faça assim: toque em **Copiar** no quadro abaixo, abra uma aba nova do navegador, **cole na barra de endereço** (lá em cima) e aperte Enter."*
 
-Se o link ficar grande demais, der erro, ou a pessoa disser que a página abriu vazia: dê o **endereço simples da página de envio** (seção 6) e explique que ela deve **copiar e colar** cada informação no quadrinho certo. Mostre cada informação separada, em blocos fáceis de copiar.
+Algumas IAs (como o Gemini) transformam links montados por elas em pesquisa do Google; o bloco para copiar resolve isso. Confira que o endereço dentro do bloco é **idêntico** ao do link e começa com `https://docs.google.com/forms/`.
+
+Se mesmo assim não funcionar, o link ficar grande demais, ou a pessoa disser que a página abriu vazia: dê o **endereço simples da página de envio** (seção 6) e explique que ela deve **copiar e colar** cada informação no quadrinho certo. Mostre cada informação separada, em blocos fáceis de copiar.
 
 ### 5.8 Depois do envio
 Diga que em poucos minutos a receita aparece no caderno e agradeça. 💛

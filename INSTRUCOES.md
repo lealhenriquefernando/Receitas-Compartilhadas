@@ -123,7 +123,20 @@ Diga que em poucos minutos a receita aparece no caderno e agradeça. 💛
 Use os dados abaixo para montar o link de envio. Cada valor precisa ser **codificado para endereço da web** (espaço vira `%20`, quebra de linha vira `%0A`, acentos e símbolos codificados no padrão UTF-8).
 
 <!-- FORMULARIO:INICIO -->
-**AINDA NÃO CONFIGURADO.** Se a pessoa quiser enviar uma receita, explique com gentileza que o envio de receitas ainda está sendo preparado e que logo vai funcionar. Mostre a receita transcrita para ela guardar enquanto isso.
+- **Endereço simples da página de envio** (para copiar e colar à mão): https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobcxKpx5EJ6_Q/viewform
+- **Modelo do link de envio.** Troque cada `{...}` pelo valor codificado:
+
+```
+https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobcxKpx5EJ6_Q/viewform?usp=pp_url&entry.623610406={CODIGO}&entry.2021878219={NOME}&entry.2123869092={CATEGORIA}&entry.634562063={NOME_DA_RECEITA}&entry.1886055489={RECEITA}
+```
+
+| No modelo | O que colocar |
+|---|---|
+| `{CODIGO}` | o código do grupo que a pessoa informou |
+| `{NOME}` | o nome de quem está enviando |
+| `{CATEGORIA}` | uma das 10 categorias, escrita exatamente igual (ex.: `P%C3%A3es` para Pães) |
+| `{NOME_DA_RECEITA}` | o nome da receita |
+| `{RECEITA}` | a receita no molde da seção 5.2, do "Categoria" até o fim |
 <!-- FORMULARIO:FIM -->
 
 ## 7. Quando a pessoa pede "como funciona"

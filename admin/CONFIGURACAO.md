@@ -28,7 +28,14 @@ As receitas são publicadas na branch `main`.
    - **Token name:** `caderno-de-receitas`
    - **Expiration:** escolha a maior validade disponível e **anote a data** (veja "Manutenção").
    - **Repository access:** **Only select repositories** → escolha **receitas-compartilhadas**.
-   - **Permissions → Repository permissions → Contents:** **Read and write**. Não marque mais nada.
+   - **Permissions:**
+     1. Clique em **+ Add permissions** (canto direito do quadro).
+     2. Busque e marque **Contents**, depois clique fora da lista.
+     3. Na linha **Contents** que aparece, troque **Read-only** por **Read and write**.
+     4. Uma linha **Metadata (Read-only)** pode aparecer sozinha. É obrigatória, deixe como está. Não adicione mais nada.
+     5. O quadro deve mostrar **Repositories 2** e **Account 0**.
+
+     (Em versões antigas da tela: **Repository permissions → Contents → Read and write**.)
 3. Clique em **Generate token** e **copie** o token (começa com `github_pat_`). Ele só aparece uma vez.
 
 ## Passo 2: Criar o Apps Script

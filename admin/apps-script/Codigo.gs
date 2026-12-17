@@ -18,7 +18,27 @@ const CONFIG = {
   INSTRUCOES: 'INSTRUCOES.md',
 };
 
-const CATEGORIAS = ['Doces', 'Salgados', 'Massas', 'Carnes', 'Aves', 'Peixes', 'Sopas', 'Saladas', 'Bebidas', 'Pães'];
+// Árvore de categorias: "Grupo › Subcategoria". A receita vai para receitas/<grupo>/<subcategoria>/.
+// Se mudar aqui, mude também _data/categorias.yml e a seção 3 do INSTRUCOES.md, e rode configurar().
+const SEPARADOR = ' › ';
+const CATEGORIAS = [
+  'Bebidas › Sucos e Vitaminas',
+  'Bebidas › Chás e Cafés',
+  'Bebidas › Drinks',
+  'Doces › Bolos e Tortas Doces',
+  'Doces › Biscoitos',
+  'Doces › Sobremesas',
+  'Doces › Caldas e Recheios',
+  'Salgados › Petiscos',
+  'Salgados › Tortas Salgadas e Pães',
+  'Salgados › Sopas',
+  'Salgados › Saladas',
+  'Salgados › Massas',
+  'Salgados › Carnes, Aves e Peixes',
+  'Salgados › Acompanhamentos',
+  'Salgados › Molhos',
+  'Salgados › Marinadas',
+];
 
 // Títulos das perguntas do formulário (não mude depois de configurar).
 const CAMPOS = {
@@ -42,9 +62,10 @@ function testarConexao() {
 }
 
 /**
- * Configuração única: cria o formulário (se ainda não existir), liga o
- * gatilho de envio e grava o link de envio dentro do INSTRUCOES.md.
- * Pode ser rodada de novo sem problema.
+ * Configuração única: cria o formulário (se ainda não existir), atualiza a
+ * lista de categorias dele, liga o gatilho de envio e grava o link de envio
+ * dentro do INSTRUCOES.md. Pode ser rodada de novo sem problema (rode de novo
+ * sempre que mudar CATEGORIAS).
  */
 function configurar() {
   verificarPropriedades_();
@@ -54,6 +75,7 @@ function configurar() {
   const formId = props.getProperty('FORM_ID');
   if (formId) {
     form = FormApp.openById(formId);
+    atualizarCategoriasDoFormulario_(form);
   } else {
     form = criarFormulario_();
     props.setProperty('FORM_ID', form.getId());
@@ -114,7 +136,7 @@ function publicarReceita_(dados) {
   if (!titulo) throw new Error('Receita sem nome.');
 
   const data = Utilities.formatDate(new Date(), CONFIG.FUSO, 'dd/MM/yyyy');
-  const pasta = 'receitas/' + slug_(categoria);
+  const pasta = 'receitas/' + categoria.split(SEPARADOR).map(slug_).join('/');
   const base = slug_(titulo) || 'receita';
 
   // Se já existir um arquivo com o mesmo nome, vira -2, -3...
@@ -177,6 +199,13 @@ function criarFormulario_() {
   return form;
 }
 
+/** Troca as opções da pergunta Categoria pela lista CATEGORIAS atual. */
+function atualizarCategoriasDoFormulario_(form) {
+  const item = form.getItems(FormApp.ItemType.LIST).filter(function (i) { return i.getTitle() === CAMPOS.categoria; })[0];
+  if (!item) throw new Error('Não achei a pergunta "' + CAMPOS.categoria + '" no formulário.');
+  item.asListItem().setChoiceValues(CATEGORIAS);
+}
+
 /** Descobre o número "entry.X" de cada pergunta, para a IA montar o link já preenchido. */
 function idsDasPerguntas_(form) {
   const ids = {};
@@ -222,7 +251,7 @@ function montarBlocoFormulario_(form) {
     '|---|---|',
     '| `{CODIGO}` | o código do grupo que a pessoa informou |',
     '| `{NOME}` | o nome de quem está enviando |',
-    '| `{CATEGORIA}` | uma das 10 categorias, escrita exatamente igual (ex.: `P%C3%A3es` para Pães) |',
+    '| `{CATEGORIA}` | a categoria **já codificada**, copiada da tabela de categorias logo abaixo |',
     '| `{NOME_DA_RECEITA}` | o nome da receita |',
   ].join('\n');
 }
@@ -320,9 +349,19 @@ function normalizar_(s) {
   return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
 }
 
+/**
+ * Aceita a categoria escrita de jeitos parecidos: "Salgados › Acompanhamentos",
+ * "Salgados > Acompanhamentos", "salgados - acompanhamentos" ou só
+ * "Acompanhamentos" (quando o nome da subcategoria não se repete).
+ */
 function acharCategoria_(valor) {
-  const alvo = normalizar_(valor);
-  return CATEGORIAS.filter(function (c) { return normalizar_(c) === alvo; })[0] || null;
+  const chave = function (s) { return normalizar_(s).replace(/[^a-z0-9]+/g, ''); };
+  const alvo = chave(valor);
+  if (!alvo) return null;
+  const exata = CATEGORIAS.filter(function (c) { return chave(c) === alvo; });
+  if (exata.length) return exata[0];
+  const porSub = CATEGORIAS.filter(function (c) { return chave(c.split(SEPARADOR)[1]) === alvo; });
+  return porSub.length === 1 ? porSub[0] : null;
 }
 
 function slug_(s) {

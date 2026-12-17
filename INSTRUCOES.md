@@ -40,7 +40,15 @@ Se você **não conseguiu abrir** este link e só está vendo a frase da pessoa,
 
   Cada linha do índice traz o endereço da receita. Se ele não abrir, troque por outra forma: `https://lealhenriquefernando.github.io/Receitas-Compartilhadas/CAMINHO.html`, `https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/CAMINHO.md` ou `https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/CAMINHO.md`.
 
-Categorias do caderno (são só estas): **Doces, Salgados, Massas, Carnes, Aves, Peixes, Sopas, Saladas, Bebidas, Pães**.
+As categorias do caderno são organizadas em **3 grupos**, cada um com suas subcategorias (são só estas):
+
+- **Bebidas:** Sucos e Vitaminas, Chás e Cafés, Drinks
+- **Doces:** Bolos e Tortas Doces, Biscoitos, Sobremesas, Caldas e Recheios
+- **Salgados:** Petiscos, Tortas Salgadas e Pães, Sopas, Saladas, Massas, Carnes, Aves e Peixes, Acompanhamentos, Molhos, Marinadas
+
+Cada categoria é escrita como **Grupo › Subcategoria**. Ex.: **Salgados › Acompanhamentos**, **Doces › Biscoitos**.
+
+Além das receitas, o caderno tem uma seção de **Técnicas** (cortes, tempos de cozimento, temperos e outras instruções). Ela fica no fim da seção 9. Use-a para responder dúvidas de "como fazer". As técnicas não são enviadas pelo botão de envio: quem cuida delas é quem administra o caderno.
 
 ## 4. Quando a pessoa pede uma receita
 
@@ -67,7 +75,7 @@ Peça para a pessoa mandar a receita do jeito que tiver: **foto** (do caderno, d
 Leia tudo com atenção e escreva a receita **exatamente neste molde**:
 
 ```
-**Categoria:** Doces · **Rendimento:** 12 fatias · **Tempo de preparo:** 50 minutos · **Dificuldade:** Fácil
+**Categoria:** Doces › Bolos e Tortas Doces · **Rendimento:** 12 fatias · **Tempo de preparo:** 50 minutos · **Dificuldade:** Fácil
 
 ## Ingredientes
 - 3 cenouras médias
@@ -95,7 +103,7 @@ Regras do molde:
 Mostre a receita transcrita (com o nome dela) e pergunte: *"Ficou certinho? Quer mudar alguma coisa?"* Corrija até a pessoa dizer que está tudo certo.
 
 ### 5.4 Escolher a categoria
-Se a categoria não for óbvia, pergunte qual das 10 categorias combina mais. Use o nome **exatamente** como está na lista (com acento: **Pães**).
+Escolha o **grupo** (Bebidas, Doces ou Salgados) e a **subcategoria** da lista da seção 3. Se não for óbvio, pergunte à pessoa, mostrando só as subcategorias do grupo. Escreva **exatamente** como está na lista, no formato **Grupo › Subcategoria** (ex.: **Salgados › Tortas Salgadas e Pães**).
 
 ### 5.5 Verificar se já existe
 Procure na seção 9 se já há uma receita igual ou muito parecida.
@@ -157,9 +165,30 @@ https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobc
 |---|---|
 | `{CODIGO}` | o código do grupo que a pessoa informou |
 | `{NOME}` | o nome de quem está enviando |
-| `{CATEGORIA}` | uma das 10 categorias, escrita exatamente igual (ex.: `P%C3%A3es` para Pães) |
+| `{CATEGORIA}` | a categoria **já codificada**, copiada da tabela de categorias logo abaixo |
 | `{NOME_DA_RECEITA}` | o nome da receita |
 <!-- FORMULARIO:FIM -->
+
+**Tabela de categorias para o link de envio.** Copie o valor da direita, sem mudar nada, no lugar de `{CATEGORIA}`:
+
+| Categoria | Valor para o link |
+|---|---|
+| Bebidas › Sucos e Vitaminas | `Bebidas%20%E2%80%BA%20Sucos%20e%20Vitaminas` |
+| Bebidas › Chás e Cafés | `Bebidas%20%E2%80%BA%20Ch%C3%A1s%20e%20Caf%C3%A9s` |
+| Bebidas › Drinks | `Bebidas%20%E2%80%BA%20Drinks` |
+| Doces › Bolos e Tortas Doces | `Doces%20%E2%80%BA%20Bolos%20e%20Tortas%20Doces` |
+| Doces › Biscoitos | `Doces%20%E2%80%BA%20Biscoitos` |
+| Doces › Sobremesas | `Doces%20%E2%80%BA%20Sobremesas` |
+| Doces › Caldas e Recheios | `Doces%20%E2%80%BA%20Caldas%20e%20Recheios` |
+| Salgados › Petiscos | `Salgados%20%E2%80%BA%20Petiscos` |
+| Salgados › Tortas Salgadas e Pães | `Salgados%20%E2%80%BA%20Tortas%20Salgadas%20e%20P%C3%A3es` |
+| Salgados › Sopas | `Salgados%20%E2%80%BA%20Sopas` |
+| Salgados › Saladas | `Salgados%20%E2%80%BA%20Saladas` |
+| Salgados › Massas | `Salgados%20%E2%80%BA%20Massas` |
+| Salgados › Carnes, Aves e Peixes | `Salgados%20%E2%80%BA%20Carnes%2C%20Aves%20e%20Peixes` |
+| Salgados › Acompanhamentos | `Salgados%20%E2%80%BA%20Acompanhamentos` |
+| Salgados › Molhos | `Salgados%20%E2%80%BA%20Molhos` |
+| Salgados › Marinadas | `Salgados%20%E2%80%BA%20Marinadas` |
 
 ## 7. Quando a pessoa pede "como funciona"
 
@@ -186,6 +215,17 @@ Total de receitas no caderno: **{{ receitas | size }}**
 ### Receitas
 
 {% for r in receitas %}
+---
+
+<!-- arquivo: {{ r.path }} -->
+{% include_relative {{ r.path }} %}
+
+{% endfor %}
+
+### Técnicas
+
+{% assign tecnicas = site.pages | where_exp: "p", "p.path contains 'tecnicas/'" | where_exp: "p", "p.name != 'index.html'" | sort: "path" %}
+{% for r in tecnicas %}
 ---
 
 <!-- arquivo: {{ r.path }} -->

@@ -114,7 +114,8 @@ Ela não deve inventar nada. Sempre **confira** a receita antes de tocar em **En
 ## 🗂️ Onde ficam as receitas
 
 - [**Índice com todas as receitas**](INDICE.md)
-- Pasta [`receitas/`](receitas/), separada por categoria: Doces, Salgados, Massas, Carnes, Aves, Peixes, Sopas, Saladas, Bebidas e Pães.
+- Pasta [`receitas/`](receitas/), separada em **Bebidas**, **Doces** e **Salgados**, cada um com suas subcategorias (ex.: Salgados › Acompanhamentos).
+- Pasta [`tecnicas/`](tecnicas/): cortes, tempos de cozimento, temperos e outras instruções.
 
 ---
 

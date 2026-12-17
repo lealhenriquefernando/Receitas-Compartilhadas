@@ -54,10 +54,10 @@ A IA vai te cumprimentar e mostrar o que você pode fazer. Exemplos do que dizer
 2. Mande a receita: **tire uma foto** do caderno ou do livro, mande um **print**, um **PDF** ou escreva o texto.
 3. A IA vai **organizar a receita** e te mostrar. **Confira** se está tudo certo. Se tiver erro, é só falar.
 4. Ela vai perguntar o **seu nome** e o **código do grupo**.
-5. Ela vai mostrar a receita num quadro. Toque em **Copiar**.
-6. Toque no **link** que ela der: abre uma página com seu nome e o nome da receita já preenchidos.
+5. Toque no **link** que ela der: abre uma página com seu nome e o nome da receita já preenchidos. Deixe essa página aberta e volte para a conversa.
    > Se abrir uma **pesquisa do Google**, copie o endereço que a IA mostrou num quadro e cole na barra de endereço do navegador.
-7. No quadro **Receita**, toque e segure e escolha **Colar**.
+6. Na conversa, a IA mostra a receita num quadro. Toque em **Copiar**.
+7. Volte para a página de envio. No quadro **Receita**, toque e segure e escolha **Colar**.
 8. Lá embaixo, toque em **Enviar**. Pronto! 🎉 Em poucos minutos a receita aparece no caderno.
 
 > Se já existir uma receita parecida, a IA mostra as diferenças e você escolhe se quer guardar a sua como uma **nova versão** ou deixar pra lá.

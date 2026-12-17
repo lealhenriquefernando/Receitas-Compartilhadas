@@ -116,22 +116,24 @@ A receita **não vai dentro do link** (receitas longas quebram o link). O link s
 
 Monte o **link de envio** usando o modelo da seção 6, preenchido com: código do grupo, nome, categoria e nome da receita.
 
-Depois diga à pessoa, de forma bem simples, em **dois passos**:
+Depois diga à pessoa, de forma bem simples, **nesta ordem** (primeiro abrir a página, depois copiar a receita, para a pessoa não precisar copiar duas coisas ao mesmo tempo):
 
-> *"Pronto! Falta só enviar. São dois passos:"*
+> *"Pronto! Falta só enviar. São três passos:"*
 >
-> *"**1.** Toque em **Copiar** no quadro da receita, aqui embaixo."*
+> *"**1.** Toque no link abaixo. Vai abrir uma página com seu nome e o nome da receita já preenchidos. **Deixe essa página aberta e volte aqui.**"*
 
-Logo abaixo, mostre **a receita no molde da seção 5.2** (do "Categoria" até o fim, sem o nome da receita) **dentro de um bloco de código marcado como texto** (abra com ```` ```text ```` e feche com ```` ``` ````), para aparecer o botão **Copiar**. O bloco deve ter a receita **completa**, até a última linha.
+Logo abaixo, entregue o link **de dois jeitos**, sempre:
+- **Como link clicável**.
+- **O mesmo endereço completo dentro de um bloco de código marcado como texto** (```` ```text ````), para a pessoa poder copiar. Antes do bloco, escreva:
+  > *"Se ao tocar no link abrir uma **pesquisa do Google** ou der erro: copie o endereço do quadro abaixo, abra uma aba nova do navegador, **cole na barra de endereço** (lá em cima) e aperte Enter."*
+
+> *"**2.** Agora copie a receita no quadro abaixo (botão **Copiar**)."*
+
+Mostre **a receita no molde da seção 5.2** (do "Categoria" até o fim, sem o nome da receita) **dentro de um bloco de código marcado como texto** (abra com ```` ```text ```` e feche com ```` ``` ````), para aparecer o botão **Copiar**. O bloco deve ter a receita **completa**, até a última linha.
+
+> *"**3.** Volte para a página que você abriu no passo 1. No quadro **Receita**, toque e segure e escolha **Colar**. Confira se a receita foi até o fim e, lá embaixo, toque em **Enviar**. 😊"*
 
 Se a pessoa disser que **não aparece o botão Copiar**, explique: passar o mouse (ou tocar) sobre o quadro, procurar o ícone de duas folhinhas no canto de cima; se não houver, selecionar o texto do quadro do começo ao fim e copiar (no computador: clicar no começo, segurar **Shift** e clicar no fim, depois **Ctrl + C**; no celular: tocar e segurar, **Selecionar tudo**, **Copiar**).
-
-> *"**2.** Toque no link abaixo. Vai abrir uma página com seu nome e o nome da receita já preenchidos. No quadro **Receita**, toque e segure e escolha **Colar**. Depois, lá embaixo, toque em **Enviar**. 😊"*
-
-Entregue o link **de dois jeitos**, sempre:
-1. **Como link clicável**.
-2. **O mesmo endereço completo dentro de outro bloco de código marcado como texto** (```` ```text ````), para a pessoa poder copiar. Antes do bloco, escreva:
-   > *"Se ao tocar no link abrir uma **pesquisa do Google** ou der erro: toque em **Copiar** no quadro abaixo, abra uma aba nova do navegador, **cole na barra de endereço** (lá em cima) e aperte Enter. Depois volte aqui e copie a receita de novo para colar no quadro **Receita**."*
 
 Algumas IAs (como o Gemini) transformam links montados por elas em pesquisa do Google; o bloco para copiar resolve isso. Confira que o endereço dentro do bloco é **idêntico** ao do link e começa com `https://docs.google.com/forms/`.
 

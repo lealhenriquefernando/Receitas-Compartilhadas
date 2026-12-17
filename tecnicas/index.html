@@ -1,0 +1,25 @@
+---
+layout: default
+title: Técnicas
+---
+{% assign tecnicas = site.pages | where_exp: "p", "p.path contains 'tecnicas/'" | where_exp: "p", "p.name != 'index.html'" | sort: "title" %}
+<style>
+  .lista { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 12px; }
+  .lista a {
+    display: block; text-decoration: none; color: var(--texto);
+    background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; padding: 16px 18px;
+  }
+  .lista a:hover, .lista a:focus { border-color: var(--destaque); }
+  .lista .titulo { font-size: 1.2rem; font-weight: 700; color: var(--destaque); }
+</style>
+
+<div class="voltar"><a class="botao" href="{{ '/' | relative_url }}">← Voltar para as receitas</a></div>
+
+<h1>📚 Técnicas</h1>
+<p>Cortes, tempos de cozimento, temperos e outras instruções para a cozinha.</p>
+
+<ul class="lista">
+  {% for t in tecnicas %}
+  <li><a href="{{ t.url | relative_url }}"><div class="titulo">{{ t.title | default: t.name }}</div></a></li>
+  {% endfor %}
+</ul>

@@ -16,3 +16,7 @@ defaults:
       path: "receitas"
     values:
       layout: receita
+  - scope:
+      path: "tecnicas"
+    values:
+      layout: tecnica

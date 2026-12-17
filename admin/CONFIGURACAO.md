@@ -81,7 +81,7 @@ As receitas são publicadas na branch `main`.
 
 1. Abra uma IA e cole a frase do [README](../README.md#passo-2-copie-e-cole-esta-frase).
 2. Envie uma receita de teste até o fim (tocar em **Enviar**).
-3. Em até 1 minuto ela deve aparecer em `receitas/<categoria>/` e no [`INDICE.md`](../INDICE.md).
+3. Em até 1 minuto ela deve aparecer em `receitas/<grupo>/<subcategoria>/` e no [`INDICE.md`](../INDICE.md).
 4. Apague a receita de teste: abra o arquivo no GitHub → **⋯** → **Delete file**. Depois edite o `INDICE.md` (✏️) e apague a linha dela.
 
 ## Passo 7: Convidar pessoas
@@ -106,3 +106,22 @@ Mande o [guia de bolso](../convite/guia-de-bolso.txt) pelo WhatsApp, com o **có
 ### Observações
 - Receitas muito longas podem gerar um link grande demais. Nesse caso a IA orienta a pessoa a copiar e colar no formulário à mão.
 - O índice pode levar alguns minutos para aparecer atualizado para a IA, por causa do cache do GitHub.
+
+---
+
+## Quando mudar a lista de categorias
+
+As categorias ficam em três lugares, que precisam estar iguais:
+
+1. `_data/categorias.yml`: botões do site.
+2. `CATEGORIAS` em `admin/apps-script/Codigo.gs`: lista do formulário e pasta onde a receita é salva.
+3. Seção 3 e tabela de categorias da seção 6 do `INSTRUCOES.md`: o que a IA usa.
+
+Depois de mudar o código no repositório, atualize o Apps Script:
+
+1. Abra o projeto do Apps Script.
+2. Apague o conteúdo do `Codigo.gs` de lá e cole o novo `admin/apps-script/Codigo.gs` inteiro. Salve.
+3. Escolha a função **`configurar`** e toque em **Executar**. Ela troca as opções da pergunta **Categoria** do formulário pela lista nova e atualiza o link de envio no `INSTRUCOES.md`.
+4. Confira no formulário se a pergunta **Categoria** mostra as opções novas (ex.: "Salgados › Acompanhamentos").
+
+Receitas que já estão no caderno não mudam de pasta sozinhas: mova à mão, se precisar.

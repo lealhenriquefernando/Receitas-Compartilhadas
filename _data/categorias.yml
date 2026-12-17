@@ -1,0 +1,32 @@
+# Árvore de categorias do caderno: grupo > subcategoria.
+# A pasta de cada receita é receitas/<grupo>/<subcategoria>/.
+# Se mudar aqui, mude também CATEGORIAS em admin/apps-script/Codigo.gs
+# e a lista da seção 3 do INSTRUCOES.md.
+- nome: Bebidas
+  slug: bebidas
+  emoji: 🥤
+  subs:
+    - { nome: Sucos e Vitaminas, slug: sucos-e-vitaminas }
+    - { nome: Chás e Cafés, slug: chas-e-cafes }
+    - { nome: Drinks, slug: drinks }
+- nome: Doces
+  slug: doces
+  emoji: 🍰
+  subs:
+    - { nome: Bolos e Tortas Doces, slug: bolos-e-tortas-doces }
+    - { nome: Biscoitos, slug: biscoitos }
+    - { nome: Sobremesas, slug: sobremesas }
+    - { nome: Caldas e Recheios, slug: caldas-e-recheios }
+- nome: Salgados
+  slug: salgados
+  emoji: 🥟
+  subs:
+    - { nome: Petiscos, slug: petiscos }
+    - { nome: Tortas Salgadas e Pães, slug: tortas-salgadas-e-paes }
+    - { nome: Sopas, slug: sopas }
+    - { nome: Saladas, slug: saladas }
+    - { nome: Massas, slug: massas }
+    - { nome: "Carnes, Aves e Peixes", slug: carnes-aves-e-peixes }
+    - { nome: Acompanhamentos, slug: acompanhamentos }
+    - { nome: Molhos, slug: molhos }
+    - { nome: Marinadas, slug: marinadas }

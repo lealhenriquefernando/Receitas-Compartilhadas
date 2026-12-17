@@ -1,14 +1,31 @@
 📖 *Caderno de Receitas Compartilhadas*
 
 Oi! Você foi convidado(a) para o nosso caderno de receitas. 💛
+Não precisa criar conta nem instalar nada. Você pode usar de dois jeitos:
 
-*🔎 Para ver as receitas*
-É só abrir este link no celular ou no computador:
+━━━━━━━━━━━━━━━
+*JEITO 1: pelo site* 🔎
+━━━━━━━━━━━━━━━
+Abra este link no celular ou no computador:
 👉 https://lealhenriquefernando.github.io/Receitas-Compartilhadas/
 
-Digite o nome da receita ou um ingrediente, ou toque numa categoria. Não precisa criar conta nem instalar nada.
+Digite o nome da receita ou um ingrediente, ou toque numa categoria.
 Dica: salve o link nos favoritos ou na tela inicial do celular.
 
-*✍️ Para colocar uma receita no caderno*
-No site, toque em "Quer colocar uma receita no caderno?" no fim da página e siga o passo a passo. Você vai usar uma IA gratuita (ChatGPT, Claude ou Gemini) e precisar do código do grupo:
+━━━━━━━━━━━━━━━
+*JEITO 2: conversando com uma IA* 💬
+━━━━━━━━━━━━━━━
+*1.* Abra uma IA gratuita: ChatGPT (chatgpt.com), Claude (claude.ai) ou Gemini (gemini.google.com). Comece uma conversa nova.
+
+*2.* Copie e cole esta frase na conversa:
+
+Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://lealhenriquefernando.github.io/Receitas-Compartilhadas/INSTRUCOES.html (se não abrir, tente este: https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INSTRUCOES.md)
+
+*3.* Converse normalmente:
+• "Tem receita de pudim?"
+• "Quero colocar uma receita" (e mande foto, PDF ou texto)
+
+Pela IA você também pode:
+• pedir para ela procurar na internet uma receita que não está no caderno;
+• *colocar receitas no caderno*. Para isso, vai precisar do código do grupo:
 🔑 *Código do grupo:* ____________

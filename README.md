@@ -17,8 +17,7 @@ Você **não precisa** criar conta, instalar nada nem entender de tecnologia.
 2. Uma destas **IAs**, que são **gratuitas**:
    - **ChatGPT**: [chatgpt.com](https://chatgpt.com)
    - **Claude**: [claude.ai](https://claude.ai)
-
-   > ⚠️ O **Gemini** não funciona com o caderno: ele não consegue abrir o link das instruções.
+   - **Gemini**: [gemini.google.com](https://gemini.google.com)
 3. O **código do grupo**: a palavra secreta que veio junto com o seu convite. Ela só é pedida quando você for **enviar** uma receita.
 
 ---
@@ -26,13 +25,13 @@ Você **não precisa** criar conta, instalar nada nem entender de tecnologia.
 ## 🚀 Como começar (3 passos)
 
 ### Passo 1: Abra a IA
-Abra o ChatGPT ou o Claude e comece uma **conversa nova**.
+Abra o ChatGPT, o Claude ou o Gemini e comece uma **conversa nova**.
 
 ### Passo 2: Copie e cole esta frase
 Toque e segure na frase abaixo, escolha **Copiar**, depois **cole** na conversa e envie:
 
 ```
-Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INSTRUCOES.md (se não abrir, tente este: https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INSTRUCOES.md)
+Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://lealhenriquefernando.github.io/Receitas-Compartilhadas/INSTRUCOES.html (se não abrir, tente este: https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INSTRUCOES.md)
 ```
 
 ### Passo 3: Converse normalmente
@@ -68,11 +67,11 @@ A IA vai te cumprimentar e mostrar o que você pode fazer. Exemplos do que dizer
 
 - mandar a frase de novo numa **conversa nova**;
 - no ChatGPT, ligar a **busca na web** (🌐) antes de mandar;
-- usar a **outra IA** da lista (ChatGPT ou Claude).
+- usar **outra IA** da lista (ChatGPT, Claude ou Gemini).
 
 Se ainda assim não funcionar:
 
-1. Abra **[esta página](https://raw.githubusercontent.com/lealhenriquefernando/receitas-compartilhadas/main/INSTRUCOES.md)** no navegador.
+1. Abra **[esta página](https://lealhenriquefernando.github.io/Receitas-Compartilhadas/INSTRUCOES.html)** no navegador.
 2. **Selecione todo o texto** (no computador: `Ctrl + A`; no celular: toque e segure, depois **Selecionar tudo**) e **copie**.
 3. **Cole** na conversa com a IA e envie.
 
@@ -85,6 +84,7 @@ Se ainda assim não funcionar:
 Algumas IAs deixam guardar instruções fixas:
 - **ChatGPT:** crie um **Projeto** e cole a frase nas **instruções do projeto**.
 - **Claude:** crie um **Projeto** e cole a frase nas **instruções do projeto**.
+- **Gemini:** crie um **Gem** e cole a frase nas **instruções**.
 
 Se achar complicado, não tem problema: colar a frase funciona sempre.
 

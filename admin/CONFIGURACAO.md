@@ -44,7 +44,8 @@ As receitas são publicadas na branch `main`.
 2. Clique em **Projeto sem título** no topo e renomeie para `Caderno de Receitas`.
 3. Apague tudo que estiver no arquivo `Código.gs`.
 4. Cole o conteúdo inteiro de [`admin/apps-script/Codigo.gs`](apps-script/Codigo.gs). Para pegar o texto puro, abra o arquivo no GitHub e clique no botão **Copy raw file** (ícone de duas folhas).
-5. Clique em 💾 **Salvar**.
+5. Salve: clique no **ícone de disquete** 💾 (à direita das setas de desfazer/refazer, acima do código) ou aperte **Ctrl + S**. O aviso "Mudanças não salvas" some.
+   ⚠️ **Não clique em "Implantar"**: não é necessário.
 
 ## Passo 3: Guardar a senha e o código do grupo
 

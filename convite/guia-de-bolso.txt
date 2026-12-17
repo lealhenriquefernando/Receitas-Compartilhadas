@@ -1,20 +1,14 @@
 📖 *Caderno de Receitas Compartilhadas*
 
 Oi! Você foi convidado(a) para o nosso caderno de receitas. 💛
-Você conversa com uma inteligência artificial e ela procura receitas e guarda as suas. Não precisa criar conta nem instalar nada.
 
-*1️⃣ Abra uma destas IAs gratuitas*
-ChatGPT (chatgpt.com), Claude (claude.ai) ou Gemini (gemini.google.com). Comece uma conversa nova.
+*🔎 Para ver as receitas*
+É só abrir este link no celular ou no computador:
+👉 https://lealhenriquefernando.github.io/Receitas-Compartilhadas/
 
-*2️⃣ Copie e cole esta frase na conversa:*
+Digite o nome da receita ou um ingrediente, ou toque numa categoria. Não precisa criar conta nem instalar nada.
+Dica: salve o link nos favoritos ou na tela inicial do celular.
 
-Por favor, abra e leia este link e siga as instruções dele a partir de agora: https://lealhenriquefernando.github.io/Receitas-Compartilhadas/INSTRUCOES.html (se não abrir, tente este: https://github.com/lealhenriquefernando/receitas-compartilhadas/blob/main/INSTRUCOES.md)
-
-*3️⃣ Converse normalmente*
-• "Tem receita de pudim?"
-• "Quero colocar uma receita" (e mande foto, PDF ou texto)
-
-Para *enviar* receitas você vai precisar do código do grupo:
+*✍️ Para colocar uma receita no caderno*
+No site, toque em "Quer colocar uma receita no caderno?" no fim da página e siga o passo a passo. Você vai usar uma IA gratuita (ChatGPT, Claude ou Gemini) e precisar do código do grupo:
 🔑 *Código do grupo:* ____________
-
-Tutorial completo: https://github.com/lealhenriquefernando/receitas-compartilhadas

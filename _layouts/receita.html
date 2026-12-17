@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<style>
+  .voltar { margin: 4px 0 12px; }
+  .receita {
+    background: var(--cartao); border: 1px solid var(--borda);
+    border-radius: 16px; padding: 8px 22px 22px;
+  }
+  .receita ul, .receita ol { padding-left: 1.3em; }
+  .receita li { margin: 6px 0; }
+  .receita ol li { margin: 12px 0; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+</style>
+
+<div class="voltar">
+  <a class="botao" href="{{ '/' | relative_url }}">← Voltar para todas as receitas</a>
+</div>
+
+<article class="receita">
+  {{ content }}
+</article>
+
+<div class="acoes">
+  <a class="botao cheio" id="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">💬 Mandar no WhatsApp</a>
+  <button class="botao" onclick="window.print()">🖨️ Imprimir</button>
+</div>
+
+<script>
+  document.getElementById('whatsapp').href = 'https://wa.me/?text=' +
+    encodeURIComponent({{ page.title | jsonify }} + ': ' + window.location.href.split('#')[0]);
+</script>

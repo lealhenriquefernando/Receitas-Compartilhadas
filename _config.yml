@@ -1,0 +1,18 @@
+title: Caderno de Receitas Compartilhadas
+description: Receitas caseiras do nosso grupo, para consultar de qualquer lugar.
+lang: pt-BR
+
+# Arquivos que não viram páginas do site.
+exclude:
+  - admin
+  - convite
+  - MOLDE-RECEITA.md
+  - receitas/README.md
+  - Gemfile
+  - Gemfile.lock
+
+defaults:
+  - scope:
+      path: "receitas"
+    values:
+      layout: receita

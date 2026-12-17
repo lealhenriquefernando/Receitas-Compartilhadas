@@ -1,13 +1,12 @@
 # 📖 Caderno de Receitas Compartilhadas
 
 Um caderno de receitas que o nosso grupo vai preenchendo junto.
-Você conversa com uma **inteligência artificial (IA)** como se fosse uma pessoa, e ela:
 
-- 🔎 **procura receitas** no caderno para você;
-- ✍️ **coloca no caderno** as receitas que você mandar: foto, PDF ou texto;
-- 🌐 se a receita não estiver no caderno, **pergunta** se você quer que ela procure na internet.
+## 👉 [Abrir o caderno de receitas](https://lealhenriquefernando.github.io/Receitas-Compartilhadas/)
 
-Você **não precisa** criar conta, instalar nada nem entender de tecnologia.
+No site você **procura receitas** pelo nome ou por ingrediente, ou navega pelas categorias. Não precisa de conta nem de IA.
+
+Para **colocar uma receita** no caderno, você usa uma **inteligência artificial (IA)** gratuita, como explicado abaixo. A IA também pode procurar uma receita na internet quando ela não estiver no caderno.
 
 ---
 

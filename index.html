@@ -1,0 +1,127 @@
+---
+layout: default
+title: Caderno de Receitas Compartilhadas
+---
+{% assign receitas = site.pages | where_exp: "p", "p.path contains 'receitas/'" | sort: "title" %}
+<style>
+  .busca { position: sticky; top: 0; background: var(--fundo); padding: 10px 0 6px; z-index: 2; }
+  .busca label { display: block; font-weight: 700; font-size: 1.15rem; margin-bottom: 6px; }
+  .busca input {
+    width: 100%; font-size: 1.15rem; padding: 14px 16px; min-height: 56px;
+    border: 2px solid var(--borda); border-radius: 14px; background: #fff; color: var(--texto);
+    font-family: inherit;
+  }
+  .busca input:focus { outline: none; border-color: var(--destaque); }
+  .categorias { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 4px; -webkit-overflow-scrolling: touch; }
+  .categorias button {
+    flex: 0 0 auto; min-height: 44px; padding: 8px 16px; border-radius: 999px;
+    border: 2px solid var(--borda); background: #fff; color: var(--texto);
+    font-size: 1rem; font-family: inherit; cursor: pointer;
+  }
+  .categorias button[aria-pressed="true"] { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+  .contagem { color: var(--suave); font-size: 0.95rem; margin: 8px 0 4px; }
+  .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .lista a {
+    display: block; text-decoration: none; color: var(--texto);
+    background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px;
+    padding: 16px 18px;
+  }
+  .lista a:hover, .lista a:focus { border-color: var(--destaque); }
+  .lista .titulo { font-size: 1.2rem; font-weight: 700; color: var(--destaque); }
+  .lista .info { color: var(--suave); font-size: 0.95rem; margin-top: 2px; }
+  .vazio {
+    display: none; background: var(--destaque-claro); border-radius: 16px; padding: 18px 20px; margin-top: 12px;
+  }
+  .boas-vindas { margin: 0 0 10px; color: var(--suave); }
+</style>
+
+<p class="boas-vindas">Digite o nome da receita ou um ingrediente, ou toque numa categoria.</p>
+
+<div class="busca">
+  <label for="campo-busca">🔎 Procurar receita</label>
+  <input id="campo-busca" type="search" placeholder="Ex.: bolo, frango, cenoura…" autocomplete="off">
+  <div class="categorias" role="group" aria-label="Categorias">
+    <button type="button" data-cat="" aria-pressed="true">Todas</button>
+    <button type="button" data-cat="doces" aria-pressed="false">🍰 Doces</button>
+    <button type="button" data-cat="salgados" aria-pressed="false">🥟 Salgados</button>
+    <button type="button" data-cat="massas" aria-pressed="false">🍝 Massas</button>
+    <button type="button" data-cat="carnes" aria-pressed="false">🥩 Carnes</button>
+    <button type="button" data-cat="aves" aria-pressed="false">🍗 Aves</button>
+    <button type="button" data-cat="peixes" aria-pressed="false">🐟 Peixes</button>
+    <button type="button" data-cat="sopas" aria-pressed="false">🍲 Sopas</button>
+    <button type="button" data-cat="saladas" aria-pressed="false">🥗 Saladas</button>
+    <button type="button" data-cat="bebidas" aria-pressed="false">🥤 Bebidas</button>
+    <button type="button" data-cat="paes" aria-pressed="false">🍞 Pães</button>
+  </div>
+</div>
+
+<p class="contagem" id="contagem">{{ receitas | size }} receita{% if receitas.size != 1 %}s{% endif %} no caderno</p>
+
+<ul class="lista" id="lista">
+  {% for r in receitas %}
+    {% assign cat = r.path | split: "/" | slice: 1 | first %}
+    {% assign texto = r.content | strip_html | normalize_whitespace %}
+    {% assign enviado = "" %}
+    {% if texto contains "Enviada por:" %}
+      {% assign enviado = texto | split: "Enviada por:" | last | split: "·" | first | remove: "*" | strip %}
+    {% endif %}
+    <li data-cat="{{ cat }}" data-texto="{{ r.title | append: ' ' | append: texto | escape }}">
+      <a href="{{ r.url | relative_url }}">
+        <div class="titulo">{{ r.title | default: r.name }}</div>
+        <div class="info">{{ cat | capitalize }}{% if enviado != "" %} · enviada por {{ enviado }}{% endif %}</div>
+      </a>
+    </li>
+  {% endfor %}
+</ul>
+
+<div class="vazio" id="vazio">
+  <strong>Não encontramos essa receita no caderno. 😕</strong>
+  <p>Tente outra palavra, como um ingrediente. Se quiser, uma IA pode procurar na internet para você ou ajudar a colocar a receita no caderno: <a href="{{ '/como-enviar.html' | relative_url }}">veja como</a>.</p>
+</div>
+
+<script>
+  (function () {
+    var nomes = { doces: 'Doces', salgados: 'Salgados', massas: 'Massas', carnes: 'Carnes', aves: 'Aves',
+      peixes: 'Peixes', sopas: 'Sopas', saladas: 'Saladas', bebidas: 'Bebidas', paes: 'Pães' };
+    var limpar = function (s) {
+      return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    };
+    var campo = document.getElementById('campo-busca');
+    var itens = Array.prototype.slice.call(document.querySelectorAll('#lista li'));
+    var botoes = Array.prototype.slice.call(document.querySelectorAll('.categorias button'));
+    var contagem = document.getElementById('contagem');
+    var vazio = document.getElementById('vazio');
+    var categoria = '';
+
+    itens.forEach(function (li) {
+      li._texto = limpar(li.getAttribute('data-texto'));
+      var info = li.querySelector('.info');
+      var cat = li.getAttribute('data-cat');
+      if (nomes[cat]) info.textContent = info.textContent.replace(/^[^·]+/, nomes[cat] + ' ');
+    });
+
+    function filtrar() {
+      var palavras = limpar(campo.value).split(/\s+/).filter(Boolean);
+      var visiveis = 0;
+      itens.forEach(function (li) {
+        var ok = (!categoria || li.getAttribute('data-cat') === categoria) &&
+          palavras.every(function (p) { return li._texto.indexOf(p) !== -1; });
+        li.style.display = ok ? '' : 'none';
+        if (ok) visiveis++;
+      });
+      contagem.textContent = visiveis + (visiveis === 1 ? ' receita' : ' receitas') +
+        (palavras.length || categoria ? ' encontrada' + (visiveis === 1 ? '' : 's') : ' no caderno');
+      vazio.style.display = visiveis ? 'none' : 'block';
+    }
+
+    campo.addEventListener('input', filtrar);
+    botoes.forEach(function (b) {
+      b.addEventListener('click', function () {
+        categoria = b.getAttribute('data-cat');
+        botoes.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        filtrar();
+      });
+    });
+    filtrar();
+  })();
+</script>

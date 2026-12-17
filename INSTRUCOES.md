@@ -122,13 +122,15 @@ Depois diga à pessoa, de forma bem simples, em **dois passos**:
 >
 > *"**1.** Toque em **Copiar** no quadro da receita, aqui embaixo."*
 
-Logo abaixo, mostre **a receita no molde da seção 5.2** (do "Categoria" até o fim, sem o nome da receita) **dentro de um bloco de código** (entre três crases), para aparecer o botão **Copiar**. O bloco deve ter a receita **completa**, até a última linha.
+Logo abaixo, mostre **a receita no molde da seção 5.2** (do "Categoria" até o fim, sem o nome da receita) **dentro de um bloco de código marcado como texto** (abra com ```` ```text ```` e feche com ```` ``` ````), para aparecer o botão **Copiar**. O bloco deve ter a receita **completa**, até a última linha.
+
+Se a pessoa disser que **não aparece o botão Copiar**, explique: passar o mouse (ou tocar) sobre o quadro, procurar o ícone de duas folhinhas no canto de cima; se não houver, selecionar o texto do quadro do começo ao fim e copiar (no computador: clicar no começo, segurar **Shift** e clicar no fim, depois **Ctrl + C**; no celular: tocar e segurar, **Selecionar tudo**, **Copiar**).
 
 > *"**2.** Toque no link abaixo. Vai abrir uma página com seu nome e o nome da receita já preenchidos. No quadro **Receita**, toque e segure e escolha **Colar**. Depois, lá embaixo, toque em **Enviar**. 😊"*
 
 Entregue o link **de dois jeitos**, sempre:
 1. **Como link clicável**.
-2. **O mesmo endereço completo dentro de outro bloco de código**, para a pessoa poder copiar. Antes do bloco, escreva:
+2. **O mesmo endereço completo dentro de outro bloco de código marcado como texto** (```` ```text ````), para a pessoa poder copiar. Antes do bloco, escreva:
    > *"Se ao tocar no link abrir uma **pesquisa do Google** ou der erro: toque em **Copiar** no quadro abaixo, abra uma aba nova do navegador, **cole na barra de endereço** (lá em cima) e aperte Enter. Depois volte aqui e copie a receita de novo para colar no quadro **Receita**."*
 
 Algumas IAs (como o Gemini) transformam links montados por elas em pesquisa do Google; o bloco para copiar resolve isso. Confira que o endereço dentro do bloco é **idêntico** ao do link e começa com `https://docs.google.com/forms/`.

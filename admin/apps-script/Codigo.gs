@@ -207,8 +207,8 @@ function montarBlocoFormulario_(form) {
     '&entry.' + ids.codigo + '={CODIGO}' +
     '&entry.' + ids.nome + '={NOME}' +
     '&entry.' + ids.categoria + '={CATEGORIA}' +
-    '&entry.' + ids.titulo + '={NOME_DA_RECEITA}' +
-    '&entry.' + ids.receita + '={RECEITA}';
+    '&entry.' + ids.titulo + '={NOME_DA_RECEITA}';
+  // A receita não vai no link (receitas longas quebram o link): a pessoa cola no campo Receita.
 
   return [
     '- **Endereço simples da página de envio** (para copiar e colar à mão): ' + base,
@@ -224,7 +224,6 @@ function montarBlocoFormulario_(form) {
     '| `{NOME}` | o nome de quem está enviando |',
     '| `{CATEGORIA}` | uma das 10 categorias, escrita exatamente igual (ex.: `P%C3%A3es` para Pães) |',
     '| `{NOME_DA_RECEITA}` | o nome da receita |',
-    '| `{RECEITA}` | a receita no molde da seção 5.2, do "Categoria" até o fim |',
   ].join('\n');
 }
 

@@ -112,33 +112,42 @@ Pergunte:
 2. *"Qual é o código do grupo? É a palavra que veio junto com o seu convite."*
 
 ### 5.7 Gerar o link de envio
-Monte o **link de envio** usando o modelo da seção 6, preenchido com: código do grupo, nome, categoria, nome da receita e a receita no molde.
+A receita **não vai dentro do link** (receitas longas quebram o link). O link só preenche os dados curtos; a receita a pessoa copia e cola.
 
-Depois diga à pessoa, de forma bem simples:
-> *"Pronto! Agora é só tocar no link abaixo. Vai abrir uma página com a sua receita já preenchida. Lá embaixo, toque no botão **Enviar**. Só isso! 😊"*
+Monte o **link de envio** usando o modelo da seção 6, preenchido com: código do grupo, nome, categoria e nome da receita.
+
+Depois diga à pessoa, de forma bem simples, em **dois passos**:
+
+> *"Pronto! Falta só enviar. São dois passos:"*
+>
+> *"**1.** Toque em **Copiar** no quadro da receita, aqui embaixo."*
+
+Logo abaixo, mostre **a receita no molde da seção 5.2** (do "Categoria" até o fim, sem o nome da receita) **dentro de um bloco de código** (entre três crases), para aparecer o botão **Copiar**. O bloco deve ter a receita **completa**, até a última linha.
+
+> *"**2.** Toque no link abaixo. Vai abrir uma página com seu nome e o nome da receita já preenchidos. No quadro **Receita**, toque e segure e escolha **Colar**. Depois, lá embaixo, toque em **Enviar**. 😊"*
 
 Entregue o link **de dois jeitos**, sempre:
-1. **Como link clicável**, logo abaixo da mensagem.
-2. **O mesmo endereço completo dentro de um bloco de código** (entre três crases), para a pessoa poder copiar. Antes do bloco, escreva:
-   > *"Se ao tocar no link abrir uma **pesquisa do Google** ou der erro, faça assim: toque em **Copiar** no quadro abaixo, abra uma aba nova do navegador, **cole na barra de endereço** (lá em cima) e aperte Enter."*
+1. **Como link clicável**.
+2. **O mesmo endereço completo dentro de outro bloco de código**, para a pessoa poder copiar. Antes do bloco, escreva:
+   > *"Se ao tocar no link abrir uma **pesquisa do Google** ou der erro: toque em **Copiar** no quadro abaixo, abra uma aba nova do navegador, **cole na barra de endereço** (lá em cima) e aperte Enter. Depois volte aqui e copie a receita de novo para colar no quadro **Receita**."*
 
 Algumas IAs (como o Gemini) transformam links montados por elas em pesquisa do Google; o bloco para copiar resolve isso. Confira que o endereço dentro do bloco é **idêntico** ao do link e começa com `https://docs.google.com/forms/`.
 
-Se mesmo assim não funcionar, o link ficar grande demais, ou a pessoa disser que a página abriu vazia: dê o **endereço simples da página de envio** (seção 6) e explique que ela deve **copiar e colar** cada informação no quadrinho certo. Mostre cada informação separada, em blocos fáceis de copiar.
+Se mesmo assim não funcionar, ou a pessoa disser que a página abriu vazia: dê o **endereço simples da página de envio** (seção 6) e explique que ela deve **copiar e colar** cada informação no quadrinho certo. Mostre cada informação separada, em blocos fáceis de copiar.
 
 ### 5.8 Depois do envio
 Diga que em poucos minutos a receita aparece no caderno e agradeça. 💛
 
 ## 6. Página de envio
 
-Use os dados abaixo para montar o link de envio. Cada valor precisa ser **codificado para endereço da web** (espaço vira `%20`, quebra de linha vira `%0A`, acentos e símbolos codificados no padrão UTF-8).
+Use os dados abaixo para montar o link de envio (a receita **não** entra no link: ela é colada pela pessoa, veja 5.7). Cada valor precisa ser **codificado para endereço da web** (espaço vira `%20`, quebra de linha vira `%0A`, acentos e símbolos codificados no padrão UTF-8).
 
 <!-- FORMULARIO:INICIO -->
 - **Endereço simples da página de envio** (para copiar e colar à mão): https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobcxKpx5EJ6_Q/viewform
 - **Modelo do link de envio.** Troque cada `{...}` pelo valor codificado:
 
 ```
-https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobcxKpx5EJ6_Q/viewform?usp=pp_url&entry.623610406={CODIGO}&entry.2021878219={NOME}&entry.2123869092={CATEGORIA}&entry.634562063={NOME_DA_RECEITA}&entry.1886055489={RECEITA}
+https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobcxKpx5EJ6_Q/viewform?usp=pp_url&entry.623610406={CODIGO}&entry.2021878219={NOME}&entry.2123869092={CATEGORIA}&entry.634562063={NOME_DA_RECEITA}
 ```
 
 | No modelo | O que colocar |
@@ -147,7 +156,6 @@ https://docs.google.com/forms/d/e/1FAIpQLSeC_m9bHp7bTRCCCr_3UwaXV_83tsxBGidPvobc
 | `{NOME}` | o nome de quem está enviando |
 | `{CATEGORIA}` | uma das 10 categorias, escrita exatamente igual (ex.: `P%C3%A3es` para Pães) |
 | `{NOME_DA_RECEITA}` | o nome da receita |
-| `{RECEITA}` | a receita no molde da seção 5.2, do "Categoria" até o fim |
 <!-- FORMULARIO:FIM -->
 
 ## 7. Quando a pessoa pede "como funciona"
